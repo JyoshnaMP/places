@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "name": "Eiffel Tower",
+    "city": "Paris",
+    "country": "France"
+  },
+  {
+    "id": "2",
+    "name": "Great Wall",
+    "city": "Beijing",
+    "country": "China"
+  },
+  {
+    "id": "3",
+    "name": "Taj Mahal",
+    "city": "Agra",
+    "country": "India"
+  }
+]
